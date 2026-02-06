@@ -1,0 +1,8 @@
+/* Mintlify Homepage Clone - Main Stylesheet */
+/* HTML & CSS only - No JavaScript, No animations, Desktop-only */
+
+@import url("./css/base.css");
+@import url("./css/header.css");
+@import url("./css/hero.css");
+@import url("./css/sections.css");
+@import url("./css/footer.css");

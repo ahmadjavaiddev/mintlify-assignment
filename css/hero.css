@@ -1,0 +1,160 @@
+/* Hero Section Styles */
+/* No animations, desktop-only */
+
+.hero-section {
+    min-height: 100vh;
+    padding-top: 100px;
+    background: url("../assets/bg-light.svg") center center / cover no-repeat;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.hero-content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+/* Banner Button */
+.banner-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 8px 6px 8px;
+    border-radius: 100px;
+    background: rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    cursor: pointer;
+}
+
+.banner-btn:hover {
+    background: rgba(0, 0, 0, 0.25);
+}
+
+.badge {
+    background: var(--mint-light);
+    color: var(--white);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 100px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.banner-text {
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.icon-circle {
+    width: 20px;
+    height: 20px;
+    background: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-circle svg {
+    width: 12px;
+    height: 12px;
+    stroke: var(--mint-primary);
+    stroke-width: 2;
+}
+
+/* Hero Text */
+.hero-text {
+    max-width: 700px;
+}
+
+.hero-text h1 {
+    font-size: 64px;
+    font-weight: 600;
+    line-height: 1.1;
+    color: var(--white);
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Email Input */
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    max-width: 420px;
+    padding: 6px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 100px;
+    backdrop-filter: blur(12px);
+    margin-top: 10px;
+}
+
+.mail-icon {
+    width: 22px;
+    height: 22px;
+    fill: rgba(255, 255, 255, 0.8);
+    margin-left: 12px;
+    flex-shrink: 0;
+}
+
+.email-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--white);
+    font-size: 15px;
+    font-family: inherit;
+    padding: 8px 0;
+}
+
+.email-input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.start-btn {
+    padding: 10px 20px;
+    background: var(--white);
+    border: none;
+    border-radius: 100px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--black);
+    cursor: pointer;
+}
+
+.start-btn:hover {
+    background: #f0f0f0;
+}
+
+/* Documentation Preview */
+.doc-preview {
+    width: 100%;
+    max-width: 1000px;
+    margin-top: 30px;
+}
+
+.doc-preview img {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}

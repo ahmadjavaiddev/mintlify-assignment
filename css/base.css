@@ -1,0 +1,48 @@
+/* Base Styles - Reset and Variables */
+
+/* CSS Variables */
+:root {
+    --mint-primary: #0d9373;
+    --mint-light: #10b981;
+    --black: #08090b;
+    --gray-dark: #374151;
+    --gray-medium: #6b7280;
+    --gray-light: #9ca3af;
+    --white: #ffffff;
+    --bg-light: #f9fafb;
+    --border-color: rgba(0, 0, 0, 0.08);
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:
+        "Inter",
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        sans-serif;
+    color: var(--black);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
