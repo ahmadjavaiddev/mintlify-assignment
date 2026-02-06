@@ -1,140 +1,136 @@
-/* Footer Styles */
-/* No animations */
-
 footer {
-    padding: 60px 40px 30px;
-    background: var(--white);
-    border-top: 1px solid var(--border-color);
+  padding: 60px 40px 30px;
+  background: var(--white);
+  border-top: 1px solid var(--border-color);
 }
 
 .footer-content {
-    display: flex;
-    justify-content: space-between;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding-bottom: 40px;
-    border-bottom: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--border-color);
 }
 
 .footer-brand {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
 .footer-logo {
-    height: 28px;
-    width: auto;
+  height: 28px;
+  width: auto;
 }
 
 .social-links {
-    display: flex;
-    gap: 12px;
+  display: flex;
+  gap: 12px;
 }
 
 .social-link {
-    width: 36px;
-    height: 36px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 8px;
-    color: var(--gray-medium);
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  color: var(--gray-medium);
 }
 
 .social-link:hover {
-    background: var(--bg-light);
-    color: var(--black);
+  background: var(--bg-light);
+  color: var(--black);
 }
 
 .footer-links {
-    display: flex;
-    gap: 60px;
+  display: flex;
+  gap: 60px;
 }
 
 .footer-column h5 {
-    font-size: 13px;
-    font-weight: 600;
-    color: var(--gray-medium);
-    text-transform: lowercase;
-    margin-bottom: 16px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gray-medium);
+  text-transform: lowercase;
+  margin-bottom: 16px;
 }
 
 .footer-column ul {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .footer-column a {
-    font-size: 14px;
-    color: var(--gray-dark);
+  font-size: 14px;
+  color: var(--gray-dark);
 }
 
 .footer-column a:hover {
-    color: var(--black);
+  color: var(--black);
 }
 
-/* Footer Bottom */
 .footer-bottom {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding-top: 24px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .security-badges {
-    display: flex;
-    align-items: center;
-    gap: 24px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
 }
 
 .badge-item {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 13px;
-    color: var(--gray-medium);
-    font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--gray-medium);
+  font-weight: 500;
 }
 
 .status-link {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 13px;
-    color: var(--gray-medium);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--gray-medium);
 }
 
 .status-dot {
-    width: 8px;
-    height: 8px;
-    background: var(--mint-light);
-    border-radius: 50%;
+  width: 8px;
+  height: 8px;
+  background: var(--mint-light);
+  border-radius: 50%;
 }
 
 .theme-switcher {
-    display: flex;
-    background: var(--bg-light);
-    border-radius: 100px;
-    padding: 4px;
+  display: flex;
+  background: var(--bg-light);
+  border-radius: 100px;
+  padding: 4px;
 }
 
 .theme-btn {
-    padding: 6px 14px;
-    border: none;
-    background: transparent;
-    border-radius: 100px;
-    font-size: 13px;
-    font-weight: 500;
-    color: var(--gray-medium);
-    cursor: pointer;
+  padding: 6px 14px;
+  border: none;
+  background: transparent;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--gray-medium);
+  cursor: pointer;
 }
 
 .theme-btn.active {
-    background: var(--white);
-    color: var(--black);
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  background: var(--white);
+  color: var(--black);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
