@@ -1,6 +1,8 @@
 # Mintlify Assignment
 
 This project recreates the Mintlify landing page using HTML and CSS.
+<!-- Live Link -->
+https://mintlify-assignment.vercel.app
 
 ## Recreated Sections
 
